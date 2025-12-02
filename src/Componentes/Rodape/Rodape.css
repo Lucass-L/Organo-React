@@ -1,0 +1,27 @@
+.rodape{
+    background-color: #6278f7;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    align-items: center;
+    background-image: url('/public/assets/imagens/fundo.png');
+    background-position: top
+}
+
+.rodape .logos {
+    display: flex;
+    gap: 40px;
+}
+
+.texto h3 {
+    color: #fff;
+    font-weight: 300;
+    font-size: 25px;
+}
+
+.organo img {
+    height: 60px;
+}
+.organo{
+    margin-top: 15px;
+}
